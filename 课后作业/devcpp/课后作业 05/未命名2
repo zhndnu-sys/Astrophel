@@ -1,0 +1,50 @@
+#include <iostream>
+using namespace std;
+class CPoint{
+private:
+	double x,y;
+public:
+	CPoint(double xp = 0,double yp = 0):x(xp),y(yp){}
+	double GetX() const {
+		return x;
+	}
+	double GetY() const {
+		return y;
+	}
+	void SetX(){
+		double xp;
+		cin >> xp;
+		x = xp;
+	}
+	void SetY(){
+		double yp;
+		cin >> yp;
+		y = yp;
+	}
+};
+class CRectangle{
+private:
+	CPoint leftBottom();
+	CPoint rightUP();
+public:
+	CRectangle(const CPoint &lb,const CPoint &ru):leftBottom(lb),rightUp(ru){}
+	void SetLPoint(const CPoint &lb){
+		leftBottom = lb;
+	}
+	void SetRPoint(const CPoint &ru){
+		rightUP = ru;
+	}	
+	void GetPerimeter(){
+		
+	}
+	void GetArea(){
+		
+	}
+};
+int main(){
+	CPoint p1(2,5);
+	CPoint p2(6,8);
+	CRectangle* a_rectangle = new CRectangle(p1,p2);
+	
+	GetPerimeter
+}
